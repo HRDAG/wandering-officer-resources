@@ -17,6 +17,15 @@ The event was co-hosted by:
   (CLEAN)](https://clean.calmatters.org/)
 - [National Police Index (NPI)](https://national.cpdp.co/)
 
+A [commemorative zine](https://vimeo.com/1173606873) was distributed to
+attendees. If you want your own copy, print out
+[wandering-officer-zine.png](./wandering-officer-zine.png) from this repo.
+[This video](https://vimeo.com/1173609305) demonstrates how to fold and cut the
+zine. If you do distribute or see the zine out in the world, take a picture and
+share it with us! You can do so by [creating a GitHub
+issue](https://github.com/HRDAG/wandering-officer-resources/issues/new) and
+adding the photo to the issue.
+
 # APTP survivor line
 
 If you have experienced a bad encounter with police and need support or someone
